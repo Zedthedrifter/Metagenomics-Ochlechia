@@ -22,7 +22,7 @@ for i in {97..102}; do
     #   -A '*.fastq.gz' : only accept files ending with .fastq.gz
     #   -nc         : no clobber – don't overwrite existing files
     #   -P "$OUTDIR": save files directly in OUTDIR
-    wget -r -np -nd -nc -A '*.fastq.gz' -P "$OUTDIR" "$SAMPLE_URL"
+    wget -r -np -nd -nc -A '*.fastq.gz' -P "$OUTDIR" "$SAMPLE_URL" --no-check-certificate
 
     # Small delay to be polite to the server
     sleep 2
